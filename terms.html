@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="Fotos/Logo.png">
+  <title>Kepler Finance</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style_terms.css">
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+<header>
+  <a href="index.html" class="logo">
+  <img src="Fotos/Logo.png" alt="Kepler logo">
+  <strong>KEPLER</strong>
+</a>
+ 
+</header>
+
+
+
+<main class="legal-wrapper">
+
+  <section class="legal-hero">
+    <h1>Terms & Conditions</h1>
+    <p>
+      These terms define the rules, responsibilities and limitations
+      governing the use of this website and our algorithmic trading software.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>1. General Use</h2>
+    <p>
+      By accessing or using this website, you acknowledge that you have read,
+      understood and agreed to these terms in full.
+      If you do not agree with any part of these terms,
+      you must discontinue use of the website immediately.
+    </p>
+    <p>
+      The content provided is for informational and educational purposes only.
+      No contractual relationship is created between the user and the provider
+      through the mere use of this website.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>2. Eligibility</h2>
+    <p>
+      Access to our products and services is strictly limited to users
+      who are at least 18 years of age.
+      It is the user’s responsibility to ensure compliance
+      with all applicable laws and regulations in their jurisdiction.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>3. Risk Disclaimer</h2>
+    <p>
+      Trading leveraged financial instruments involves substantial risk
+      and may result in the loss of part or all of your invested capital.
+      Past performance does not guarantee future results.
+    </p>
+    <p>
+      Our software does not predict markets and does not eliminate risk.
+      All trading decisions remain solely the responsibility of the user.
+      Never trade with capital you cannot afford to lose.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>4. Limitation of Liability</h2>
+    <p>
+      We shall not be held liable for any direct, indirect or consequential
+      loss arising from the use or inability to use our products or website,
+      including but not limited to technical failures,
+      broker execution issues or external service disruptions.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>5. Software Usage</h2>
+    <p>
+      Our products are provided as algorithmic trading tools
+      such as Expert Advisors, indicators or related components.
+      Users are advised to test all systems on demo accounts
+      before deploying them in live trading environments.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>6. Refund Policy</h2>
+    <p>
+      Refunds are available only within the defined refund period
+      starting from the date of purchase.
+      Additional licenses or upgrades are non-refundable.
+    </p>
+    <p>
+      Refund requests must be submitted through the official user account
+      and confirmed within the required timeframe.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>7. User Conduct</h2>
+    <p>
+      You agree not to misuse the website, attempt unauthorized access,
+      distribute malicious software, or engage in automated data extraction
+      without explicit written permission.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>8. Intellectual Property</h2>
+    <p>
+      All content, including text, software, branding and design,
+      is protected by applicable intellectual property laws.
+      Unauthorized reproduction or distribution is strictly prohibited.
+    </p>
+  </section>
+
+  <section class="legal-section">
+    <h2>9. Changes to These Terms</h2>
+    <p>
+      We reserve the right to update or modify these terms at any time.
+      Continued use of the website after changes are published
+      constitutes acceptance of the updated terms.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>
+    © KEPLER Finance — Algorithmic Trading Software  
+    <br>
+    Educational use only. No financial advice provided.
+  </p>
+</footer>
+<!-- AUTH MODAL -->
+<div id="authModal" class="auth-modal">
+  <div class="auth-box">
+
+    <h3 id="authTitle">Login</h3>
+
+    <input id="authEmail" type="email" placeholder="Email">
+    <input id="authPassword" type="password" placeholder="Password">
+    <input id="authConfirm" type="password" placeholder="Confirm password" style="display:none;">
+
+    <div class="auth-buttons">
+      <button id="mainAuthBtn">Login</button>
+    </div>
+
+    <p id="toggleAuthMode" class="auth-toggle-text">
+      Don't have an account?
+      <span class="register-pill">Register</span>
+    </p>
+
+    <button class="close-btn" onclick="closeAuthModal()">Close</button>
+
+  </div>
+  <div id="authMessage" class="auth-message"></div>
+</div>
+<script src="auth.js"></script>
+</body>
+</html>

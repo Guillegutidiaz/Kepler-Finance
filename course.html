@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="Fotos/Logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style_course.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+  <a href="index.html" class="logo">
+  <img src="Fotos/Logo.png" alt="Kepler logo">
+  <strong>KEPLER</strong>
+</a>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="products.html">EXPERTS</a>
+    <a href="course.html">TRAINING</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="FAQ.html">FAQ</a>
+    <a href="#" class="authButton">LOGIN</a>
+  </nav>
+</header>
+
+<!-- ================= COURSE ================= -->
+<section class="course-highlight">
+  <div class="course-card">
+    <div class="course-left">
+
+      <h2>Foundations of Algorithmic Trading</h2>
+
+      <p class="course-lead">
+        Understand how systematic trading really works before deploying real capital.
+      </p>
+
+      <p>
+        This course is designed for traders who want to move beyond indicators and intuition,
+        and gain a structured understanding of how algorithmic trading systems operate in real markets.
+      </p>
+
+      <p>
+        We focus on execution, risk behavior and system logic — the elements that determine
+        whether a strategy survives outside backtests.
+      </p>
+
+      <!-- CONTENT -->
+      <div class="course-content">
+        <div class="course-points-wrapper">
+          <ul class="course-points">
+            <li>How markets, brokers and MetaTrader actually work</li>
+            <li>Orders, spreads, slippage and real execution</li>
+            <li>Market structure: trends, ranges and key levels</li>
+            <li>From discretionary rules to systematic strategies</li>
+            <li>Building indicators and Expert Advisors in MQL5</li>
+            <li>Strategy testing, optimization and robustness</li>
+            <li>Why most EAs fail in real accounts</li>
+            <li>Intro to Python for validation</li>
+            <li>VPS and execution stability</li>
+          </ul>
+        </div>
+
+        <div class="course-video">
+          <div class="video-mock">
+            2 min course overview
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIONS -->
+      <div class="course-actions">
+        <a href="checkout.html?product=course&license=single&language=en"
+        id="purchase-course"
+        class="btn-primary"
+        data-checkout>
+        Purchase course
+      </a>
+
+        <div class="course-language">
+          <label for="lang-course">Language</label>
+          <select id="lang-course">
+            <option value="en" selected>English</option>
+            <option value="es">Español</option>
+          </select>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENTORSHIP ================= -->
+<section class="mentorship-highlight">
+  <div class="mentorship-card">
+
+    <div class="mentorship-left">
+      <div class="image-mock">
+        Mentorship & Support
+      </div>
+    </div>
+
+    <div class="mentorship-right">
+      <h2>Guided Mentorship & Technical Support</h2>
+
+      <p class="mentorship-lead">
+        Choose the level of support that fits your needs.
+      </p>
+
+      <div class="select-block">
+        <label for="mentorship-type">Mentorship type</label>
+        <select id="mentorship-type">
+          <option value="qa">Technical Q&A</option>
+          <option value="review">System Review</option>
+          <option value="project">Project-Based Support</option>
+        </select>
+      </div>
+
+      <div id="mentorship-info" class="mentorship-info"></div>
+
+      <div class="select-block">
+        <label for="lang-mentorship">Language</label>
+        <select id="lang-mentorship">
+          <option value="en" selected>English</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+
+      <div class="mentorship-actions">
+        <a href="checkout.html?product=mentorship&type=qa&language=en"
+        id="request-mentorship"
+        class="btn-primary"
+        data-checkout>
+        Request mentorship – €<span id="mentorship-price"></span>
+      </a>
+
+      
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 KEPLER Finance. All rights reserved.<br><br>
+  Trading financial instruments involves a high level of risk and may not be suitable for all investors.
+  All content is provided for educational purposes only and does not constitute financial or investment advice.
+</footer>
+
+<!-- SCRIPT 1: Mentorship Description -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const mentorshipSelect = document.getElementById("mentorship-type");
+  const mentorshipInfo = document.getElementById("mentorship-info");
+
+  const mentorshipContent = {
+    qa: `
+      <p>Informal session to discuss specific doubts about trading systems or automation concepts.</p>
+      <ul>
+        <li>General guidance</li>
+        <li>Concept clarification</li>
+        <li>No formal audit or guarantees</li>
+      </ul>
+      <p><em>Availability subject to schedule.</em></p>
+    `,
+    review: `
+      <p>High-level feedback on your approach and logic. Not a certified audit.</p>
+      <ul>
+        <li>General observations</li>
+        <li>Risk awareness discussion</li>
+        <li>Improvement ideas</li>
+      </ul>
+      <p><em>Educational purposes only.</em></p>
+    `,
+    project: `
+      <p>Conversation about your project ideas and possible directions.</p>
+      <ul>
+        <li>Brainstorming session</li>
+        <li>Architecture discussion</li>
+        <li>Tool suggestions</li>
+      </ul>
+      <p><em>No ongoing support commitment.</em></p>
+    `
+  };
+
+  function updateMentorshipInfo() {
+    const type = mentorshipSelect.value;
+    mentorshipInfo.innerHTML = mentorshipContent[type];
+  }
+
+  mentorshipSelect.addEventListener("change", updateMentorshipInfo);
+  updateMentorshipInfo();
+});
+</script>
+
+<!-- SCRIPT 2: Mentorship Button -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  const mentorshipSelect = document.getElementById("mentorship-type");
+  const requestBtn = document.getElementById("request-mentorship");
+  const priceEl = document.getElementById("mentorship-price");
+
+  const mentorshipPrices = {
+    qa: 79,
+    review: 149,
+    project: 249
+  };
+
+  const mentorshipLabels = {
+    qa: "Request Q&A",
+    review: "Request Review",
+    project: "Request Project Support"
+  };
+
+  function updateMentorshipButton() {
+    const type = mentorshipSelect.value;
+    const price = mentorshipPrices[type];
+
+    priceEl.textContent = price;
+    requestBtn.innerHTML = `${mentorshipLabels[type]} – €<span id="mentorship-price">${price}</span>`;
+    requestBtn.href = `checkout.html?product=mentorship&license=${type}&language=${document.getElementById("lang-mentorship").value}`;
+  }
+
+  mentorshipSelect.addEventListener("change", updateMentorshipButton);
+  updateMentorshipButton();
+});
+</script>
+<!-- AUTH MODAL -->
+<div id="authModal" class="auth-modal">
+  <div class="auth-box">
+
+    <h3 id="authTitle">Login</h3>
+
+    <input id="authEmail" type="email" placeholder="Email">
+    <input id="authPassword" type="password" placeholder="Password">
+
+    <input id="authConfirm" type="password" placeholder="Confirm password" style="display:none;">
+
+    <div class="auth-buttons">
+      <button id="mainAuthBtn">Login</button>
+    </div>
+
+    <p id="toggleAuthMode" class="auth-toggle-text">
+      Don't have an account? 
+      <span class="register-pill">Register</span>
+    </p>
+
+    <button class="close-btn" onclick="closeAuthModal()">Close</button>
+
+  </div>
+  <div id="authMessage" class="auth-message"></div>
+</div>
+
+<script src="auth.js"></script>
+
+</body>
+</html>

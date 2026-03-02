@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout – VisionEA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style_checkout.css">
+</head>
+
+<body>
+
+<header>
+  <strong>VisionEA</strong>
+</header>
+
+<main class="checkout-wrapper">
+
+  <h1>Order summary</h1>
+
+  <div class="checkout-card">
+
+    <div class="checkout-row">
+      <span>Product</span>
+      <strong id="product-name"></strong>
+    </div>
+
+    <div class="checkout-row">
+      <span>License</span>
+      <strong id="product-license"></strong>
+    </div>
+
+    <div class="checkout-row">
+      <span>Language</span>
+      <strong id="product-language"></strong>
+    </div>
+
+    <div class="checkout-row">
+      <span>Price</span>
+      <strong id="product-price"></strong>
+    </div>
+
+    <div class="checkout-row">
+      <span>Email</span>
+      <strong id="user-email"></strong>
+    </div>
+
+    <div class="checkout-divider"></div>
+
+    <div class="coupon-box">
+      <input type="text" id="coupon-code" placeholder="Discount code">
+      <button type="button" id="apply-coupon">Apply</button>
+    </div>
+
+    <div class="checkout-row">
+      <span>Discount</span>
+      <strong id="discount-amount">€0.00</strong>
+    </div>
+
+    <div class="checkout-row total">
+      <span>Total</span>
+      <strong id="final-price"></strong>
+    </div>
+
+    <a id="payment-link" href="#" class="btn-primary">
+      Proceed to payment
+    </a>
+
+  </div>
+
+</main>
+
+<footer>
+  © 2026 VisionEA. All rights reserved.
+</footer>
+
+<script src="auth.js"></script>
+<script src="checkout.js"></script>
+
+</body>
+</html>

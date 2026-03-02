@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="Fotos/Logo.png">
+  <title>KEPLER</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CONTACT STYLES -->
+  <link rel="stylesheet" href="style.contact.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <a href="index.html" class="logo">
+  <img src="Fotos/Logo.png" alt="Kepler logo">
+  <strong>KEPLER</strong>
+</a>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="products.html">EXPERTS</a>
+      <a href="course.html">TRAINING</a>
+      <a href="contact.html">CONTACT</a>
+      <a href="FAQ.html">FAQ</a>
+      <a href="#" class="authButton">LOGIN</a>
+    </nav>
+  </header>
+
+  <!-- ================= CONTACT HEADER ================= -->
+  <section class="contact-header">
+    <h1>Thank you for your interest in .....</h1>
+
+    <p>
+      We appreciate any comments, questions, or feedback you may have.
+    <p>  
+      Feel free to contact us anytime — our support team will respond as soon as possible.
+    </p>
+
+    <p>
+      Before reaching out, please check our
+      <a href="#">FAQ page</a>.
+      You may find your answer there.
+    </p>
+  </section>
+
+  <!-- ================= FORM ================= -->
+  <section class="contact-section">
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name..." required>
+      <input type="email" placeholder="Your Email Address..." required>
+      <input type="text" placeholder="Subject..." required>
+      <textarea placeholder="Your message..." required></textarea>
+
+      <div class="privacy">
+        <input type="checkbox" required>
+        <span>
+          I consent to VisionEA
+          <a href="#">Privacy Policy</a>.
+        </span>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+ 
+ <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="course.html">TRAINING</a>
+      <a href="contact.html">CONTACT</a>
+      <a href="FAQ.html">FAQ</a>
+      <a href="#">LOGIN</a>
+      <a href="terms.html">TERMS</a>
+      <a href="privacy.html">PRIVACY</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="#">I</a>
+      <a href="#">▶</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+
+    <div class="footer-legal">
+       <p class="copyright">
+      © 2026 VisionEA. All rights reserved.
+    </p>
+
+    <div class="legal-text">
+      <p>
+        Trading foreign exchange, indices, cryptocurrencies and CFDs on margin carries
+        a high level of risk and may not be suitable for all investors. Leverage can work
+        both for and against you. Before deciding to trade, you should carefully consider
+        your investment objectives, level of experience and risk tolerance.
+      </p>
+
+      <p>
+        There is a possibility that you may sustain a loss of some or all of your initial
+        investment and therefore you should not invest money that you cannot afford to lose.
+        Trading involves significant risk and is not suitable for all investors.
+      </p>
+
+      <p>
+        Information provided on this website is for educational and informational purposes
+        only and does not constitute investment advice, financial advice, trading advice,
+        or any other sort of advice. Past performance is not indicative of future results.
+      </p>
+
+      <p>
+        VisionEA does not guarantee profits or freedom from loss. All trading decisions
+        are made at your own risk and discretion.
+      </p>
+    </div>
+
+    <!-- AUTH MODAL -->
+<div id="authModal" class="auth-modal">
+  <div class="auth-box">
+
+    <h3 id="authTitle">Login</h3>
+
+    <input id="authEmail" type="email" placeholder="Email">
+    <input id="authPassword" type="password" placeholder="Password">
+    <input id="authConfirm" type="password" placeholder="Confirm password" style="display:none;">
+
+    <div class="auth-buttons">
+      <button id="mainAuthBtn">Login</button>
+    </div>
+
+    <p id="toggleAuthMode" class="auth-toggle-text">
+      Don't have an account?
+      <span class="register-pill">Register</span>
+    </p>
+
+    <button class="close-btn" onclick="closeAuthModal()">Close</button>
+
+  </div>
+  <div id="authMessage" class="auth-message"></div>
+</div>
+<script src="auth.js"></script>
+</body>
+
+</html>
